@@ -1,1 +1,1 @@
-Welcome to the project-server wiki!
+[This is a Sudoku Server App](https://github.com/Haus4/project-server/wiki/Sudoku-Server)
